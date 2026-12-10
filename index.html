@@ -92,7 +92,7 @@ body {
 		</style>
 		<link id="-gd-engine-icon" rel="icon" type="image/png" href="index.icon.png" />
 <link rel="apple-touch-icon" href="index.apple-touch-icon.png"/>
-<script>(function(){var f=window.fetch;window.fetch=function(u,o){var s=typeof u==='string'?u:(u&&u.url)||'';if(/index\.wasm($|\?)/.test(s)){return f(s.replace('index.wasm','index.wasm.gz'),o).then(function(r){if(!r.ok)return r;return r.arrayBuffer().then(function(b){var h=new Uint8Array(b,0,2);var body=(h[0]===31&&h[1]===139)?new Response(new Blob([b]).stream().pipeThrough(new DecompressionStream('gzip'))).arrayBuffer():Promise.resolve(b);return body.then(function(w){return new Response(w,{headers:{'Content-Type':'application/wasm'}});});});});}return f(u,o);};})();</script>
+<style>#hb-splash{position:fixed;inset:0;z-index:9999;display:flex;flex-direction:column;align-items:center;justify-content:center;background:radial-gradient(circle at 50% 35%,#1d4b59 0%,#0b1e26 100%);color:#fff7e8;font-family:system-ui,-apple-system,sans-serif;transition:opacity .5s ease;pointer-events:none}#hb-splash.done{opacity:0}#hb-title{font-size:clamp(34px,6vw,60px);font-weight:900;letter-spacing:.12em;color:#f5c542;text-shadow:0 4px 0 #07141a;margin-bottom:10px}#hb-sub{font-size:15px;opacity:.85;margin-bottom:24px}#hb-bar-bg{width:min(360px,80vw);height:12px;border-radius:999px;background:#07141a;border:2px solid #f5c542;overflow:hidden}#hb-bar{width:35%;height:100%;background:linear-gradient(90deg,#f2a33a,#ffe27a);animation:hb-load 1.8s ease-in-out infinite}@keyframes hb-load{0%{transform:translateX(-100%)}100%{transform:translateX(320%)}}</style><script>(function(){var f=window.fetch;window.fetch=function(u,o){var s=typeof u==='string'?u:(u&&u.url)||'';if(/index\.wasm($|\?)/.test(s)){return f(s.replace('index.wasm','index.wasm.gz'),o).then(function(r){if(!r.ok)return r;return r.arrayBuffer().then(function(b){var h=new Uint8Array(b,0,2);var body=(h[0]===31&&h[1]===139)?new Response(new Blob([b]).stream().pipeThrough(new DecompressionStream('gzip'))).arrayBuffer():Promise.resolve(b);return body.then(function(w){return new Response(w,{headers:{'Content-Type':'application/wasm'}});});});});}return f(u,o);};window.addEventListener('DOMContentLoaded',function(){var d=document.createElement('div');d.id='hb-splash';d.innerHTML='<div id="hb-title">HATCHBORNE</div><div id="hb-sub">Awakening the Skies — Loading Island...</div><div id="hb-bar-bg"><div id="hb-bar"></div></div>';document.body.appendChild(d);var chk=setInterval(function(){var st=document.getElementById('status');if(!st||st.style.visibility==='hidden'||st.style.display==='none'){d.classList.add('done');clearInterval(chk);setTimeout(function(){d.remove();},600);}},300);});})();</script>
 	</head>
 	<body>
 		<canvas id="canvas">
@@ -111,7 +111,7 @@ body {
 
 		<script src="index.js"></script>
 		<script>
-const GODOT_CONFIG = {"args":[],"canvasResizePolicy":2,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":true,"executable":"index","experimentalVK":false,"fileSizes":{"index.pck":56849152,"index.wasm":39514754},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4};
+const GODOT_CONFIG = {"args":[],"canvasResizePolicy":2,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":true,"executable":"index","experimentalVK":false,"fileSizes":{"index.pck":56988512,"index.wasm":39514754},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4};
 const GODOT_THREADS_ENABLED = false;
 const engine = new Engine(GODOT_CONFIG);
 
